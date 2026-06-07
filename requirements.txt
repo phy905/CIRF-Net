@@ -1,0 +1,14 @@
+datasetsforecast
+lightgbm
+markdown2
+matplotlib
+numpy
+pandas
+pillow
+psutil
+weasyprint
+scikit-learn
+seaborn
+statsmodels
+torch
+transformers
